@@ -1,4 +1,4 @@
-If your Scrypted NVR is having issues with Object Detection, do the following:
+If your Scrypted NVR is having issues with Object Detection, perform the following tests to determine where it is broken. Then let koush know results.
 
 ## 1. Verify Motion Sensor
 
@@ -8,6 +8,8 @@ You can check if motion events are being reported from the camera in the Events 
 
 ## 2. Verify Object Detector
 
+### Image
+
 Navigate to the appropriate Detector (`CoreML` on Mac, `TensorFlow Lite` on Linux, etc), and save/drag this test image into to the detector:
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690188-7a25983a-0630-44e9-9e2d-b4ac150f1524.jpg">
@@ -16,12 +18,7 @@ The results should look similar to this:
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690065-2623baa0-69c1-481a-901b-9ce4213b2ce3.png">
 
-
-## 3. Verify Scrypted NVR Object Detection
-
-This is like the previous step, except the detection test is performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin).
-
-## 4. Analyze Video
+### Video
 
 Navigate to a camera within the Management Console that has a person or car within view. Deselect `Scrypted NVR Object Detection` (if it is selected). Select CoreML/TensorFlow. 
 
@@ -34,3 +31,8 @@ Click Analyze.
 Verify the video detection highlights the car or person with a red box.
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690855-4cec5488-8318-4bb0-96ad-4f8d4a7d619c.png">
+
+
+## 3. Verify Scrypted NVR Object Detection
+
+This is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin).
