@@ -1,4 +1,4 @@
-If your Scrypted NVR is having issues with Object Detection, perform the following tests to determine where it is broken. Then let koush know results.
+If your Scrypted NVR is having issues with Object Detection, perform the following tests to determine where it is broken. Then let koush know results on Discord's #nvr channel.
 
 ## 1. Verify Motion Sensor
 
