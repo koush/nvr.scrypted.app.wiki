@@ -1,6 +1,6 @@
 ## 1. Verify Motion Sensor
 
-You can check if motion events are being reported from the camera in the Events tab. The camera needs a functional motion sensor, otherwise the smart detections will not be triggered.
+Check if motion events are being reported from the camera in the Events tab. The camera needs a functional motion sensor, otherwise the smart detections will not be triggered.
 
 <img width="808" alt="image" src="https://user-images.githubusercontent.com/73924/230681469-783cd4e2-9a20-4b47-aba1-c2d6e92e20d8.png">
 
