@@ -1,0 +1,18 @@
+## 1. Verify Motion Sensor
+
+You can check if motion events are being reported from the camera in the Events tab.
+
+<img width="808" alt="image" src="https://user-images.githubusercontent.com/73924/230681469-783cd4e2-9a20-4b47-aba1-c2d6e92e20d8.png">
+
+## 3. Verify Scrypted NVR Object Detection
+
+1. Navigate to a camera within the Management Console that has a person or car within view. Select the `Object Detection` Settings pill.
+2. Click Analyze.
+
+<img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690743-4278f538-abbd-4e79-a85a-ffdd08a0eaf9.png">
+
+3. Open the camera stream in the Management Console.
+4. Verify the video detection highlights the car or person with a red box.
+
+<img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690855-4cec5488-8318-4bb0-96ad-4f8d4a7d619c.png">
+
