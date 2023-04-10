@@ -37,4 +37,6 @@ Verify the video detection highlights the car or person with a red box.
 
 This is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin).
 
+<img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/231005720-21f5f85d-268c-41a4-97dc-fc92a1578c9d.png">
+
 After this step, `Scrypted NVR Object Detection` should once again be enabled on the camera.
