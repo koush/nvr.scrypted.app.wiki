@@ -16,3 +16,6 @@ You can check if motion events are being reported from the camera in the Events 
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690855-4cec5488-8318-4bb0-96ad-4f8d4a7d619c.png">
 
+# Troubleshooting
+
+If the previous steps failed, there are [troubleshooting steps](https://github.com/koush/nvr.scrypted.app/wiki/Object-Detection-Troubleshooting) to diagnose the issue.
