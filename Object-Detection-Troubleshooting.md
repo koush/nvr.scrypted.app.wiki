@@ -1,5 +1,9 @@
 If your Scrypted NVR is having issues with Object Detection, perform the following tests to determine where it is broken. Then let koush know results on Discord's #nvr channel.
 
+## 0. Rerun Installer
+
+If this is a local (not Docker) installation, rerun the install script.
+
 ## 1. Verify Motion Sensor
 
 You can check if motion events are being reported from the camera in the Events tab.
