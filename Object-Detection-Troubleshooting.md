@@ -24,7 +24,7 @@ The results should look similar to this:
 
 ### Video
 
-Navigate to a camera within the Management Console that has a person or car within view. Deselect `Scrypted NVR Object Detection` (if it is selected). Select CoreML/TensorFlow. 
+Navigate to a camera within the Management Console that has a person or car within view. Deselect `Scrypted NVR Object Detection` (if it is selected). Select CoreML/OpenVINO/TensorFlow, whatever was installed automatically. 
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690707-2226bd09-dc74-4cb9-be66-14ae7de411c2.png">
 
