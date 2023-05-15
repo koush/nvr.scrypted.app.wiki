@@ -1,0 +1,25 @@
+# Scrypted NVR and the Home Assistant Addon
+
+Scrypted NVR provides Home Assistant cards when Scrypted is installed as an addon. Within the Scrypted NVR UI, open a camera's settings and click `Integrate` to get the Home Assistant card URL.
+
+Example:
+
+```
+/local/scrypted_card.html?id=SCRYPTED_CAMERA_ID]&accessToken=HA_LONG_LIVED_ACCESS_TOKEN
+```
+
+The path will need to be filled in with a long lived access token from Home Assistant.
+
+The above card will show a static image, which will play the live stream when clicked. To autoplay video, use the `live` query parameter:
+
+```
+/local/scrypted_card.html?id=SCRYPTED_CAMERA_ID&accessToken=HA_LONG_LIVED_ACCESS_TOKEN&live=true
+```
+
+Activity notifications can be sent from Scrypted to the Home Assistant App. The Home Assistant plugin is automatically installed in Scrypted. All `notify` services from Home Assistant will be synced. Each `notify` service can be assigned to a `Scrypted NVR User`. The notifications received by that Home Assistant App can be configured once assigned to a user.
+
+Scrypted NVR notification clicks will be sent to the Lovelace URL `/lovelace/scrypted-nvr-[camera-id]` where `camera-id` is the numeric `id` (visible in the browser URL) of the camera.
+
+Home Assistant users can create a Lovelace url that contains that camera.
+
+There is currently no way for Home Assistant notifications to deep link into addons.
