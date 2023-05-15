@@ -1,5 +1,7 @@
 # Scrypted NVR and the Home Assistant Addon
 
+## Cards
+
 Scrypted NVR provides Home Assistant cards when Scrypted is installed as an addon. Within the Scrypted NVR UI, open a camera's settings and click `Integrate` to get the Home Assistant card URL.
 
 Example:
@@ -15,6 +17,8 @@ The above card will show a static image, which will play the live stream when cl
 ```
 /local/scrypted_card.html?id=SCRYPTED_CAMERA_ID&accessToken=HA_LONG_LIVED_ACCESS_TOKEN&live=true
 ```
+
+## Notifications
 
 Activity notifications can be sent from Scrypted to the Home Assistant App. The Home Assistant plugin is automatically installed in Scrypted. All `notify` services from Home Assistant will be synced. Each `notify` service can be assigned to a `Scrypted NVR User`. The notifications received by that Home Assistant App can be configured once assigned to a user.
 
