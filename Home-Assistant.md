@@ -18,6 +18,9 @@ The above card will show a static image, which will play the live stream when cl
 
 Activity notifications can be sent from Scrypted to the Home Assistant App. The Home Assistant plugin is automatically installed in Scrypted. All `notify` services from Home Assistant will be synced. Each `notify` service can be assigned to a `Scrypted NVR User`. The notifications received by that Home Assistant App can be configured once assigned to a user.
 
+<img width="600" alt="image" src="https://github.com/koush/nvr.scrypted.app/assets/73924/0568f8eb-19ba-4395-823c-793f2cc78ee7">
+
+
 Scrypted NVR notification clicks will be sent to the Lovelace URL `/lovelace/scrypted-nvr-[camera-id]` where `camera-id` is the numeric `id` (visible in the browser URL) of the camera.
 
 Home Assistant users can create a Lovelace url that contains that camera.
