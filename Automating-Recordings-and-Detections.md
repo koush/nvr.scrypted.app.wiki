@@ -9,6 +9,7 @@ const cameras = [
 const nvr = systemManager.getDeviceById('@scrypted/nvr');
 const nvrDetection = systemManager.getDeviceById('@scrypted/nvr', 'detection');
 
+// CHANGE THIS TO "nvr" to disable recording. By default it disables detections.
 const thingToToggle = nvrDetection;
 
 function getCameras() {
