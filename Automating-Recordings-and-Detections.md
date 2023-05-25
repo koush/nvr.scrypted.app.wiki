@@ -1,6 +1,7 @@
 This is a script that creates a switch that can toggle either the NVR recording or detections (modify as necessary).
 
 ```ts
+// Add your cameras by name here. These are examples.
 const cameras = [
     'Kitchen',
     'Front Door',
@@ -9,7 +10,8 @@ const cameras = [
 const nvr = systemManager.getDeviceById('@scrypted/nvr');
 const nvrDetection = systemManager.getDeviceById('@scrypted/nvr', 'detection');
 
-// CHANGE THIS TO "nvr" to toggle recording. By default it disables detections.
+// CHANGE THIS TO "nvr" to toggle recording.
+// CHANGE THIS TO "nvrDetection" to toggle detection.
 const thingToToggle = nvrDetection;
 
 function getCameras() {
