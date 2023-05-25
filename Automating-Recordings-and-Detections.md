@@ -1,6 +1,6 @@
 This is a script that creates a switch that can toggle either the NVR recording or detections (modify as necessary).
 
-```
+```ts
 const cameras = [
     'Kitchen',
     'Front Door',
