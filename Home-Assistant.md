@@ -4,7 +4,7 @@ https://github.com/koush/nvr.scrypted.app/assets/73924/3f6e7624-68d4-4c05-9709-3
 
 ## Cards
 
-Scrypted NVR provides Home Assistant cards when Scrypted is installed as an addon. Within the Scrypted NVR UI, open a camera's settings and click `Integrate` to get the Home Assistant card URL.
+Scrypted NVR provides Home Assistant cards that feature low latency playback and two way audio. Within the Scrypted NVR UI, open a camera's settings and click `Integrate` to get the Home Assistant card URL.
 
 Example:
 
