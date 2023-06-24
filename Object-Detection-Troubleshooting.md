@@ -14,7 +14,7 @@ You can check if motion events are being reported from the camera in the Events 
 
 ### Image
 
-Navigate to the appropriate Detector (`CoreML` on Mac, `TensorFlow Lite` on Linux, `Tensorflow` on Windows, etc), and save/drag this test image into to the detector:
+Navigate to the appropriate Detector (`CoreML` on Mac, `OpenVINO` on Linux or Windows, etc), and save/drag this test image into to the detector:
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/230690188-7a25983a-0630-44e9-9e2d-b4ac150f1524.jpg">
 
