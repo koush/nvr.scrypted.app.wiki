@@ -39,7 +39,10 @@ Verify the video detection highlights the car or person with a red box.
 
 ## 3. Verify Scrypted NVR Object Detection
 
-This is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin). The NVR Object Detection will only show the red detection boxes when an object is actively moving in view.
+1. Deselect the detector (CoreML/OpenVINO/TensorFlow).
+2. Select `Scrypted NVR Object Detection` (which was selected prior to the test).
+
+This step is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection`. The NVR Object Detection will only show the red detection boxes when an object is actively moving in view.
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/231005720-21f5f85d-268c-41a4-97dc-fc92a1578c9d.png">
 
