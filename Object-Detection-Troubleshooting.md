@@ -39,7 +39,7 @@ Verify the video detection highlights the car or person with a red box.
 
 ## 3. Verify Scrypted NVR Object Detection
 
-This is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin).
+This is like the previous step, except the image and video detection tests are performed on the `Scrypted NVR Object Detection` (this can be located within the NVR plugin). The red detection boxes will only be shown when an object is actively moving in view. 
 
 <img width="360" alt="image" src="https://user-images.githubusercontent.com/73924/231005720-21f5f85d-268c-41a4-97dc-fc92a1578c9d.png">
 
